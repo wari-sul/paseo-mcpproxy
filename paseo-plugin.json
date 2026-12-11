@@ -1,0 +1,9 @@
+{
+  "id": "paseo-mcpproxy",
+  "media": [],
+  "requirements": {
+    "paseo": ">=0.20.3"
+  },
+  "name": "MCPProxy",
+  "description": "Adds a shared MCPProxy hub to every agent on this host."
+}
